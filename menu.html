@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>DutchmanGrill | Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
@@ -17,7 +20,15 @@
         <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
       </nav>
-      <a class="btn btn-primary" href="contact.html">Directions</a>
+      <div style="display:flex;gap:10px;align-items:center;">
+        <a class="btn btn-primary" href="contact.html">Directions</a>
+        <a class="btn btn-secondary" href="https://www.facebook.com/profile.php?id=61589129420720" style="display:inline-flex;align-items:center;gap:8px;" target="_blank">
+          <svg aria-hidden="true" fill="#1877F2" height="18" viewbox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg">
+            <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.099 4.388 23.094 10.125 24v-8.438H7.078v-3.49h3.047V9.413c0-3.017 1.792-4.686 4.533-4.686 1.312 0 2.686.235 2.686.235v2.962h-1.514c-1.491 0-1.956.93-1.956 1.885v2.263h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.099 24 12.073z"></path>
+          </svg>
+          Facebook
+        </a>
+      </div>
     </div>
   </header>
 
@@ -50,7 +61,7 @@
           <article class="card">
             <div class="card-body">
               <div class="menu-row"><h3>Ceviche</h3><span>$14.99</span></div>
-              <p>Fresh seafood marinated in citrus with tomatoes, onions, and cilantro.</p>
+              <p>Fresh shrimp and fish marinated in citrus juices with tomatoes, onions, cilantro, avocado, and jalapeños. Served chilled with crispy tortilla chips.</p>
             </div>
           </article>
           <article class="card">
@@ -208,13 +219,13 @@
           <article class="card">
             <div class="card-body">
               <div class="menu-row"><h3>Fresh Oysters Dozen</h3><span>$17.99</span></div>
-              <p>A dozen fresh oysters served on the half shell.</p>
+              <p>Fresh Gulf oysters served on the half shell over ice with lemon and cocktail sauce. Fresh, chilled, and shucked to order.</p>
             </div>
           </article>
           <article class="card">
             <div class="card-body">
               <div class="menu-row"><h3>Fresh Oysters Half Dozen</h3><span>$9.99</span></div>
-              <p>A half dozen fresh oysters served on the half shell.</p>
+              <p>Fresh Gulf oysters served on the half shell over ice with lemon and cocktail sauce. Fresh, chilled, and shucked to order.</p>
             </div>
           </article>
         </div>
@@ -282,7 +293,7 @@
           <article class="card">
             <div class="card-body">
               <div class="menu-row"><h3>Stuffed Flounder</h3><span>$24.99</span></div>
-              <p>Flounder filled with seasoned seafood stuffing and baked.</p>
+              <p>Tender flounder stuffed with our signature seafood stuffing and topped with a creamy lemon butter sauce. Served with seasoned rice and mixed vegetables.</p>
             </div>
           </article>
           <article class="card">
@@ -311,8 +322,8 @@
           </article>
           <article class="card">
             <div class="card-body">
-              <div class="menu-row"><h3>Snapper</h3><span>$32.99</span></div>
-              <p>Fresh snapper grilled and lightly seasoned.</p>
+              <div class="menu-row"><h3>Stuffed Snapper w Shrimp</h3><span>$32.99</span></div>
+              <p>Blackened snapper topped with grilled shrimp and our rich house lemon butter sauce. Served with seasoned rice and mixed vegetables.</p>
             </div>
           </article>
           <article class="card">
@@ -423,14 +434,15 @@
     // Store the photos in images/MenuPics/ or update the paths below.
     const menuPhotos = {
       "Calamari": "images/MenuPics/Appetizer/Calamari.jpg",
-      "Ceviche" : "images/MenuPics/Appetizer/CevicheChips2.jpg",
+      "Ceviche" : "images/MenuPics/Appetizer/Ceviche_Requested_USEME.jpg",
       "Shrimp Po'Boy" : "images/MenuPics/PoBoys/ShrimpPoBoy.jpg",
       "Mushroom Burger" : "images/MenuPics/Burgers/MushroomBurger.jpg",
       "Chipotle Chicken" : "images/MenuPics/Burgers/ChipotleChicken.jpg",
       "Fresh Oysters Dozen" : "images/MenuPics/Oysters/FreshOysters12ct.jpg",
       "Stuffed Shrimp (4)": "images/MenuPics/Fried/StuffedShrimp4ct.jpg",
       "Fried Shrimp (8)": "images/MenuPics/Fried/FriedShrimp8ct.jpg",
-      "Stuffed Flounder": "images/MenuPics/Grilled/StuffedFlounder.jpg",
+      "Stuffed Flounder": "images/MenuPics/Grilled/StuffedFlounder_USEME.jpg",
+      "Stuffed Snapper w Shrimp": "images/MenuPics/Grilled/StuffedSnapperWShrimp.jpg",
       "Asian Tuna": "images/MenuPics/Grilled/AsianTuna.jpg"
     };
 
